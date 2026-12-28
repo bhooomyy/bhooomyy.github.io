@@ -629,7 +629,7 @@
                     </span>
                 </div>
 
-                <p>Master of Applied Computer Science @ Concordia. Data analyst and BI professional with hands-on experience in ETL pipeline design, star-schema modeling, DAX development, and executive dashboard delivery. Python | SQL | Power BI | Tableau | Azure</p>
+                <p>Data Engineer building reliable ETL/ELT pipelines and lakehouse solutions on Azure. Hands-on with Databricks, PySpark, Delta Lake, and Azure Data Factory, from raw ingestion through Bronze–Silver–Gold layers to analytics-ready models in Power BI. Master of Applied Computer Science, Concordia University. <br>Python | SQL | PySpark | Databricks | Delta Lake | Azure Data Factory | Power BI</p>
 
                 <div class="hero-stats">
                     <div class="stat">
@@ -664,26 +664,45 @@
             <h2 class="section-title">EXPERIENCE</h2>
             <p class="section-subtitle">Professional Journey</p>
         </div>
-
+<!-- Alumo - Current -->
+<div class="exp-card current">
+    <div class="exp-header">
+        <div class="exp-role">Data Analyst <span class="exp-badge current-badge">PRESENT</span></div>
+        <div class="exp-company">Alumo <span class="exp-badge">Permanent · Full-time</span></div>
+        <div class="exp-meta">
+            <span>📅 Aug 2026 – Present · 5 mos</span>
+            <span>📍 Waterloo, ON, Canada </span>
+        </div>
+    </div>
+    <ul class="exp-bullets">
+        <li>Process and validate student enrollment files, including new enrollments, Flex selections, opt-outs, and in-plan changes, before preparing and sending carrier-ready files for plan activation.</li>
+        <li>Work with enrollment data associated with Sun Life, Canada Life, Desjardins, and Green Shield, ensuring files meet required formats and business rules before submission.</li>
+        <li>Identify and resolve data discrepancies during enrollment processing, validating records and reconciling outputs to ensure accurate carrier submissions and downstream plan activation.</li>
+        <li>Support invoicing and billing reporting by preparing, validating, and reconciling enrollment and plan data used in financial and operational workflows.</li>
+        <li>Develop VBA, Excel, and Python scripts to automate repetitive data-processing tasks, reduce manual effort, and improve consistency across recurring workflows.</li>
+        <li>Contribute to data ingestion, transformation, validation, and ETL workflows, improving the reliability of data moving between operational processes and downstream systems.</li>
+        <li>Contribute to the rebuilding of data workflows and infrastructure as three organizations integrate into one, supporting more standardized and scalable data processes.</li>
+    </ul>
+</div>
+        
         <div class="experience-timeline">
-
             <!-- Vosyn - Current -->
             <div class="exp-card current">
                 <div class="exp-header">
-                    <div class="exp-role">Data Analyst – Risk Analyst <span class="exp-badge current-badge">PRESENT</span></div>
-                    <div class="exp-company">Vosyn <span class="exp-badge">Contract · Full-time</span></div>
+                    <div class="exp-role">Data Consultant </div>
+                    <div class="exp-company">Vosyn <span class="exp-badge">Internship</span></div>
                     <div class="exp-meta">
-                        <span>📅 Apr 2026 – Present · 3 mos</span>
+                        <span>📅 Apr 2026 – Aug 2026 · 5 mos</span>
                         <span>📍 Montreal, QC · Remote</span>
                     </div>
                 </div>
                 <ul class="exp-bullets">
-                    <li>Developed Python automation scripts to streamline financial data reconciliation workflows, eliminating manual effort in identifying billing discrepancies, duplicate entries, and mismatched transaction records</li>
-                    <li>Performed end-to-end data reconciliation across accounts payable and receivable including bill creation, verification, and editing in QuickBooks ensuring financial records are accurate, complete, and audit-ready</li>
-                    <li>Conducted risk identification and documentation flagging data integrity issues, financial discrepancies, and process vulnerabilities with structured reporting aligned to compliance standards</li>
-                    <li>Built SQL-based analytical queries to support ad hoc financial investigations, trend analysis, and variance reporting across accounts, vendors, and cost centers</li>
-                    <li>Maintained detailed compliance documentation including data dictionaries, process runbooks, and audit trails to support internal review and regulatory requirements</li>
-                    <li>Collaborated with finance and accounting leadership presenting data findings and translating complex analytical outputs into clear business recommendations</li>
+                    <li>Built and managed Azure Data Factory pipelines processing 10M+ records daily for business intelligence and reporting.</li>
+<li>Cut data preparation time by 40% by automating ingestion with tumbling-window and storage-event triggers.</li>
+<li>Delivered a 7-year, ~80 GB production migration, resolving ADF timeout failures through 20K-row batching, concurrency tuning, and explicit timeout settings.</li>
+<li>Reduced ingestion errors by 20% by adding proactive monitoring, logging, and alerting across pipelines.</li>
+<li>Managed Azure SQL Database, ADLS Gen2, and Blob Storage as pipeline sources and targets.</li>
+<li>Versioned and promoted pipeline code using GitHub and Azure DevOps CI/CD.</li>
                 </ul>
             </div>
 
@@ -698,21 +717,20 @@
                     </div>
                 </div>
                 <ul class="exp-bullets">
-                    <li>Engineered and maintained end-to-end ETL pipelines using Azure Data Factory and PySpark to ingest, transform, and load supply chain data across vendor, inventory, and transaction domains</li>
-                    <li>Performed comprehensive data cleaning including null handling, missing data imputation, data type standardization, deduplication, and discrepancy resolution ensuring high-quality datasets for downstream analytics</li>
-                    <li>Conducted data validation and ad hoc analysis on supply chain transactions, vendor performance, and stock level data to identify anomalies and support operational decision-making</li>
-                    <li>Built and published interactive dashboards and reports in Power BI and Tableau, providing real-time visibility into supply chain KPIs for senior management and cross-functional teams</li>
-                    <li>Wrote complex SQL queries and Python scripts to support data extraction, transformation, and exploratory analysis across large-scale SCM datasets</li>
-                    <li>Collaborated with stakeholders across procurement, logistics, and vendor management to gather requirements and translate business needs into analytical solutions</li>
-                    <li>Followed SDLC practices throughout the analytics development lifecycle from requirements gathering and solution design through testing, deployment, and documentation</li>
-                    <li>Communicated analytical insights and project updates to senior leadership and cross-functional teams in a fast-paced supply chain environment</li>
+                 <li>Designed scalable ETL/ELT pipelines in Azure Databricks using PySpark and SQL, applying a Bronze–Silver–Gold medallion architecture on Delta Lake.</li>
+                 <li>Implemented incremental loading, schema enforcement, and MERGE-based upserts to keep Delta tables current and reliable.</li>
+                 <li>Reduced data processing time by 30% by optimizing PySpark and Spark SQL transformations and automating Databricks workflows.</li>
+                 <li>Maintained 99%+ data consistency across all three layers through null checks, deduplication, and row-count reconciliation.</li>
+                 <li>Strengthened data governance with Unity Catalog, using RBAC, catalog- and schema-level permissions, and data lineage.</li>
+                 <li>Secured pipeline access with Azure Key Vault and service principal-based authentication.</li>
+                 <li>Supported UAT and releases across DEV, UAT, and PROD with regression testing, exception handling, and environment-specific configurations.</li>
                 </ul>
             </div>
 
             <!-- August Infotech -->
             <div class="exp-card">
                 <div class="exp-header">
-                    <div class="exp-role">Data Analyst <span class="exp-badge">Internship</span></div>
+                    <div class="exp-role">Data Consultant / QA Tester<span class="exp-badge">Internship</span></div>
                     <div class="exp-company">August Infotech</div>
                     <div class="exp-meta">
                         <span>📅 Jan 2022 – Jun 2022 · 6 mos</span>
@@ -720,12 +738,13 @@
                     </div>
                 </div>
                 <ul class="exp-bullets">
-                    <li>Performed data validation and quality checks on large datasets using Python and Excel to ensure accuracy and consistency across reporting pipelines</li>
-                    <li>Wrote and executed SQL queries to extract, transform, and analyze data from relational databases in support of business reporting</li>
-                    <li>Built and maintained dashboards and visual reports using Power BI and Tableau to communicate key metrics to stakeholders</li>
-                    <li>Conducted A/B testing and UAT to validate data-driven features and ensure analytical outputs met business specifications</li>
-                    <li>Automated data extraction and reporting workflows using Python and Selenium, reducing manual effort in recurring data tasks</li>
-                    <li>Tracked and managed data quality issues and test metrics using Zephyr, maintaining structured documentation for traceability</li>
+                    <li>Developed Azure Data Factory pipelines to consolidate multi-source data into curated, reporting-ready Gold layer datasets.</li>
+<li>Modelled Gold layer tables with standardized business logic to give Power BI a consistent source for reporting and insights.</li>
+<li>Cut Power BI report load time by 35% by developing and tuning complex SQL queries.</li>
+<li>Improved query performance by 40% by optimizing Azure SQL data warehouse tables, indexes, and stored procedures.</li>
+<li>Reduced audit discrepancies by 25% through SCD Type 2 logic, data validation, and automated reconciliation.</li>
+<li>Improved reporting turnaround by 30% using joins, CTEs, window functions, and stored procedures.</li>
+<li>Documented ETL specifications, source-to-target mappings, and data dictionaries to support traceability.</li>
                 </ul>
             </div>
 
@@ -739,55 +758,62 @@
             <p class="section-subtitle">Languages, Tools & Platforms</p>
         </div>
         <div class="skills-grid">
-            <div class="skill-block">
-                <h3>Languages & Core</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">SQL</span>
-                    <span class="skill-tag">DAX</span>
-                </div>
-            </div>
-            <div class="skill-block">
-                <h3>BI & Visualization</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Power BI</span>
-                    <span class="skill-tag">Tableau</span>
-                    <span class="skill-tag">Power Query</span>
-                </div>
-            </div>
-            <div class="skill-block">
-                <h3>Databases & SQL</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">PostgreSQL</span>
-                    <span class="skill-tag">MySQL</span>
-                    <span class="skill-tag">Advanced SQL</span>
-                </div>
-            </div>
-            <div class="skill-block">
-                <h3>Python Libraries</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Pandas</span>
-                    <span class="skill-tag">NumPy</span>
-                    <span class="skill-tag">Matplotlib</span>
-                </div>
-            </div>
-            <div class="skill-block">
-                <h3>Cloud & Data</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Azure Data Factory</span>
-                    <span class="skill-tag">Azure Synapse</span>
-                    <span class="skill-tag">Blob Storage</span>
-                    <span class="skill-tag">Azure SQL Database</span>
-                </div>
-            </div>
-            <div class="skill-block">
-                <h3>Tools & Governance</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag">Advanced Excel</span>
-                    <span class="skill-tag">GitHub</span>
-                    <span class="skill-tag">BRD Authoring</span>
-                </div>
-            </div>
+    <div class="skill-block">
+        <h3>Languages & Core</h3>
+        <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+            <span class="skill-tag">PySpark</span>
+            <span class="skill-tag">Spark SQL</span>
+        </div>
+    </div>
+    <div class="skill-block">
+        <h3>Lakehouse & Processing</h3>
+        <div class="skill-tags">
+            <span class="skill-tag">Azure Databricks</span>
+            <span class="skill-tag">Delta Lake</span>
+            <span class="skill-tag">Medallion Architecture</span>
+            <span class="skill-tag">Pandas / NumPy</span>
+        </div>
+    </div>
+    <div class="skill-block">
+        <h3>Azure Cloud & Orchestration</h3>
+        <div class="skill-tags">
+            <span class="skill-tag">Azure Data Factory</span>
+            <span class="skill-tag">ADLS Gen2</span>
+            <span class="skill-tag">Blob Storage</span>
+            <span class="skill-tag">Azure Synapse</span>
+        </div>
+    </div>
+    <div class="skill-block">
+        <h3>Databases & Modeling</h3>
+        <div class="skill-tags">
+            <span class="skill-tag">Azure SQL Database</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">Star Schema / SCD Type 2</span>
+        </div>
+    </div>
+    <div class="skill-block">
+        <h3>Governance & DevOps</h3>
+        <div class="skill-tags">
+            <span class="skill-tag">Unity Catalog</span>
+            <span class="skill-tag">Azure Key Vault</span>
+            <span class="skill-tag">Azure DevOps CI/CD</span>
+            <span class="skill-tag">Git / GitHub</span>
+        </div>
+    </div>
+    <div class="skill-block">
+        <h3>BI & Automation</h3>
+        <div class="skill-tags">
+            <span class="skill-tag">Power BI / DAX</span>
+            <span class="skill-tag">Power Query</span>
+            <span class="skill-tag">Tableau</span>
+            <span class="skill-tag">Excel / VBA</span>
+        </div>
+    </div>
+</div>
+        
         </div>
     </section>
 
